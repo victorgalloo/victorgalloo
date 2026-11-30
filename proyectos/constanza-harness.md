@@ -61,15 +61,15 @@ A mí sólo me llega lo que de verdad necesita una persona: un acceso, dinero, a
 
 ## En números
 
-Corte del 27 de noviembre de 2026, del tablero interno de métricas.
+Corte del 30 de noviembre de 2026, del tablero interno de métricas.
 
 | Qué | Cifra |
 |---|---|
-| Agentes con un área a su cargo | 44 |
-| Rutinas activas (las de mi equipo) | 104 |
-| Veces que trabajaron del 24 al 26 de noviembre | 306 |
-| Rutinas con una falla en su última vuelta | 4 (0 en el corte del 24 de noviembre) |
-| Tiempo en contestarme (mediana) | 2.5 minutos |
+| Agentes con un área a su cargo | 45 |
+| Rutinas activas (las de mi equipo) | 112 |
+| Veces que trabajaron del 27 al 29 de noviembre | 441 |
+| Rutinas con una falla en su última vuelta | 1 (4 en el corte del 27 de noviembre) |
+| Tiempo en contestarme (mediana) | 2.5 minutos (del 24 al 26 de noviembre; del 27 al 29 no llegó ningún mensaje) |
 
 ## Cómo está armado
 

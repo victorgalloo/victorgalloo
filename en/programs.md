@@ -2,7 +2,7 @@
 
 [Leer en español](../programas.md) · [Back to the profile](../README.en.md)
 
-SuperLeads has grown 100% bootstrapped. The programs below pay for part of the compute and open doors. This page says what was received, what was done with it and what comes next. As of November 27, 2026.
+SuperLeads has grown 100% bootstrapped. The programs below pay for part of the compute and open doors. This page says what was received, what was done with it and what comes next. As of November 30, 2026.
 
 ## Where we stand
 
@@ -19,6 +19,7 @@ SuperLeads has grown 100% bootstrapped. The programs below pay for part of the c
 | Mistral for Startups | Application sent; waiting for an answer | November 16, 2026 |
 | AWS Community Builders | On the waitlist | November 20, 2026 |
 | OpenAI OpenWorks Partner | Nomination sent; waiting for an answer | November 24, 2026 |
+| Cursor ambassador program | Waiting for an answer | November 29, 2026 |
 
 ## What was done with what was received
 
