@@ -61,15 +61,15 @@ Only what truly needs a person reaches me: an access, money, something legal or 
 
 ## In numbers
 
-As of November 30, 2026, from the internal metrics board.
+As of December 3, 2026, from the internal metrics board.
 
 | What | Figure |
 |---|---|
-| Agents, each owning one area | 45 |
-| Active routines (my team only) | 112 |
-| Times they worked from November 27 to 29 | 441 |
-| Routines that failed on their last run | 1 (4 at the November 27 cut) |
-| Time to answer me (median) | 2.5 minutes (November 24 to 26; no messages arrived November 27 to 29) |
+| Agents, each owning one area | 48 |
+| Active routines (my team only) | 133 |
+| Times they worked from November 30 to December 2 | 423 |
+| Routines that failed on their last run | 4 (1 at the November 30 cut) |
+| Time to answer me (median) | 2.4 minutes (November 30 to December 2; 71 of 97 messages answered) |
 
 ## How it is built
 

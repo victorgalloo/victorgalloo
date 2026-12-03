@@ -20,18 +20,18 @@ SuperLeads' code is proprietary and lives in private repositories. This profile 
 
 ## At a glance
 
-As of November 30, 2026. These figures come from my internal metrics board; an agent refreshes them every 3 days.
+As of December 3, 2026. These figures come from my internal metrics board; an agent refreshes them every 3 days.
 
 | What | Figure | What it counts |
 |---|---|---|
-| AI agents, each owning one area | 45 | One per social network, SEO, metrics, clients, events and more |
-| Active routines | 112 | My team only: scheduled tasks with a written procedure and an expected result. The whole server, with the rest of SuperLeads and internal ones, runs more |
-| Times they worked in 3 days | 441 | November 27 to 29; excludes those that run every few minutes |
-| My requests on record | 404 (312 closed; 72% of the 109 new ones in the period, resolved) | Everything I ask for stays on the list until it is closed |
-| Time to answer me | 2.5 minutes (median) | November 24 to 26, 5 of 5 messages on the page answered; none arrived November 27 to 29 |
-| Work to date | About 1,290 saved changes across 540 sessions | August 11 to November 15, 2026; November 27 to 29 added 263 changes across 91 sessions |
+| AI agents, each owning one area | 48 | One per social network, SEO, metrics, clients, events and more |
+| Active routines | 133 | My team only: scheduled tasks with a written procedure and an expected result. The whole server, with the rest of SuperLeads and internal ones, runs more |
+| Times they worked in 3 days | 423 | November 30 to December 2; excludes those that run every few minutes |
+| My requests on record | 562 (454 closed; 78% of the 153 new ones in the period, resolved) | Everything I ask for stays on the list until it is closed |
+| Time to answer me | 2.4 minutes (median) | November 30 to December 2; 71 of 97 messages on the page answered |
+| Work to date | About 1,290 saved changes across 540 sessions | August 11 to November 15, 2026; November 30 to December 2 added 315 changes across 142 sessions |
 
-What went wrong is counted too: at this cut, 1 of the 112 routines failed on its last run (4 at the November 27 cut and 0 at the November 24 one). Between November 26 and 27 several routines moved to Gemini on Vertex AI so they always run within credits; the stumbles of that move were fixed in the following days.
+What went wrong is counted too: at this cut, 4 of the 133 routines failed on their last run (1 at the November 30 cut and 4 at the November 27 one). Between November 26 and 27 several routines moved to Gemini on Vertex AI so they always run within credits; the stumbles of that move were fixed in the following days.
 
 ## What I build
 
@@ -139,7 +139,7 @@ flowchart TB
 | OpenAI OpenWorks Partner | Nomination sent on November 24, 2026; waiting | — |
 | Cursor ambassador program | Waiting for an answer since November 29, 2026 | — |
 
-I also contribute to open-source AI agent projects: 9 open pull requests as of November 27, 2026 — 5 to [Hermes Agent](https://github.com/NousResearch/hermes-agent) (which Constanza runs on), 2 to [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples), 1 to [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) and 1 to [Agent Squad](https://github.com/2FastLabs/agent-squad).
+I also contribute to open-source AI agent projects: 11 open pull requests as of December 3, 2026 — 5 to [Hermes Agent](https://github.com/NousResearch/hermes-agent) (which Constanza runs on), 4 to [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples), 1 to [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) and 1 to [Agent Squad](https://github.com/2FastLabs/agent-squad).
 
 Detail, with what was achieved and what comes next: [Programs and partners](en/programs.md).
 
@@ -147,7 +147,7 @@ Detail, with what was achieved and what comes next: [Programs and partners](en/p
 
 **Achieved with what was received (October and November 2026)**
 
-- A commercial operation that works with 45 agents and 112 routines (as of November 30, 2026), running all day in the AWS Mexico region.
+- A commercial operation that works with 48 agents and 133 routines (as of December 3, 2026), running all day in the AWS Mexico region.
 - Our own admissions AI, trained on NVIDIA Nemotron with anonymized conversations, and a blind exam that tells us which system to trust with a school. Results and caveats: [the AWS and NVIDIA case](https://github.com/victorgalloo/superleads-ai-aws-nvidia).
 - Everything documented in public, in Spanish and English, with dated figures and with what failed.
 

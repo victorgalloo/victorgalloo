@@ -2,7 +2,7 @@
 
 [Read in English](en/programs.md) · [Volver al perfil](README.md)
 
-SuperLeads ha crecido 100% con recursos propios. Los programas de abajo pagan una parte del cómputo y abren puertas. Aquí está qué se recibió, qué se hizo con eso y qué sigue. Corte del 30 de noviembre de 2026.
+SuperLeads ha crecido 100% con recursos propios. Los programas de abajo pagan una parte del cómputo y abren puertas. Aquí está qué se recibió, qué se hizo con eso y qué sigue. Corte del 3 de diciembre de 2026.
 
 ## Dónde estamos
 
@@ -65,7 +65,7 @@ El plan completo y lo que se solicita: [Plan y solicitud de créditos](https://g
 ## Lo que devolvemos
 
 - **Documentación pública,** en español y en inglés, con cifras fechadas y con los intentos que fallaron.
-- **Aportes a código abierto.** 9 propuestas de mejora abiertas al 27 de noviembre de 2026: 5 en [Hermes Agent](https://github.com/NousResearch/hermes-agent), 2 en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples), 1 en [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) y 1 en [Agent Squad](https://github.com/2FastLabs/agent-squad).
+- **Aportes a código abierto.** 11 propuestas de mejora abiertas al 3 de diciembre de 2026: 5 en [Hermes Agent](https://github.com/NousResearch/hermes-agent), 4 en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples), 1 en [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) y 1 en [Agent Squad](https://github.com/2FastLabs/agent-squad).
 - **Un caso en español y en México.** Constanza corre en la región de AWS en México, y el problema que atacamos es de escuelas de Latinoamérica.
 - **Lo aprendido, por escrito.** Artículos sobre admisiones en [victorgallo.com](https://victorgallo.com).
 

@@ -20,18 +20,18 @@ El código de SuperLeads es de la casa y vive en repositorios privados. Aquí es
 
 ## De un vistazo
 
-Corte del 30 de noviembre de 2026. Estas cifras salen de mi tablero interno de métricas y un agente las pone al día cada 3 días.
+Corte del 3 de diciembre de 2026. Estas cifras salen de mi tablero interno de métricas y un agente las pone al día cada 3 días.
 
 | Qué | Cifra | Qué cuenta |
 |---|---|---|
-| Agentes de IA con un área a su cargo | 45 | Uno por red social, SEO, métricas, clientes, eventos y más |
-| Rutinas activas | 112 | Las de mi equipo: tareas con horario, procedimiento escrito y resultado esperado. El servidor completo, con las del resto de SuperLeads y las internas, corre más |
-| Veces que trabajaron en 3 días | 441 | Del 27 al 29 de noviembre; no cuenta las que corren cada pocos minutos |
-| Pedidos míos registrados | 404 (312 cerrados; 72% de los 109 nuevos del periodo, resueltos) | Todo lo que pido queda anotado hasta que se cierra |
-| Tiempo en contestarme | 2.5 minutos (mediana) | Del 24 al 26 de noviembre, 5 de 5 mensajes contestados en la página; del 27 al 29 no llegó ninguno |
-| Trabajo acumulado | Unos 1,290 cambios guardados en 540 sesiones | Del 11 de agosto al 15 de noviembre de 2026; del 27 al 29 de noviembre se sumaron 263 cambios en 91 sesiones |
+| Agentes de IA con un área a su cargo | 48 | Uno por red social, SEO, métricas, clientes, eventos y más |
+| Rutinas activas | 133 | Las de mi equipo: tareas con horario, procedimiento escrito y resultado esperado. El servidor completo, con las del resto de SuperLeads y las internas, corre más |
+| Veces que trabajaron en 3 días | 423 | Del 30 de noviembre al 2 de diciembre; no cuenta las que corren cada pocos minutos |
+| Pedidos míos registrados | 562 (454 cerrados; 78% de los 153 nuevos del periodo, resueltos) | Todo lo que pido queda anotado hasta que se cierra |
+| Tiempo en contestarme | 2.4 minutos (mediana) | Del 30 de noviembre al 2 de diciembre; 71 de 97 mensajes en la página contestados |
+| Trabajo acumulado | Unos 1,290 cambios guardados en 540 sesiones | Del 11 de agosto al 15 de noviembre de 2026; del 30 de noviembre al 2 de diciembre se sumaron 315 cambios en 142 sesiones |
 
-Lo que no salió bien también se cuenta: en este corte, 1 de las 112 rutinas falló en su última vuelta (4 en el corte del 27 de noviembre y 0 en el del 24). Entre el 26 y el 27 de noviembre varias rutinas pasaron a Gemini en Vertex AI para trabajar siempre dentro de créditos; los tropiezos de ese cambio se corrigieron en los días siguientes.
+Lo que no salió bien también se cuenta: en este corte, 4 de las 133 rutinas fallaron en su última vuelta (1 en el corte del 30 de noviembre y 4 en el del 27). Entre el 26 y el 27 de noviembre varias rutinas pasaron a Gemini en Vertex AI para trabajar siempre dentro de créditos; los tropiezos de ese cambio se corrigieron en los días siguientes.
 
 ## Lo que construyo
 
@@ -137,7 +137,7 @@ flowchart TB
 | OpenAI OpenWorks Partner | Nominación enviada el 24 de noviembre de 2026; en espera | — |
 | Programa de embajadores de Cursor | En espera de respuesta desde el 29 de noviembre de 2026 | — |
 
-También aporto a proyectos de código abierto de agentes de IA: 9 propuestas de mejora abiertas al 27 de noviembre de 2026 —5 en [Hermes Agent](https://github.com/NousResearch/hermes-agent) (sobre el que corre Constanza), 2 en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples), 1 en [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) y 1 en [Agent Squad](https://github.com/2FastLabs/agent-squad)—.
+También aporto a proyectos de código abierto de agentes de IA: 11 propuestas de mejora abiertas al 3 de diciembre de 2026 —5 en [Hermes Agent](https://github.com/NousResearch/hermes-agent) (sobre el que corre Constanza), 4 en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples), 1 en [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) y 1 en [Agent Squad](https://github.com/2FastLabs/agent-squad)—.
 
 Detalle, con lo logrado y lo que sigue: [Programas y aliados](programas.md).
 
@@ -145,7 +145,7 @@ Detalle, con lo logrado y lo que sigue: [Programas y aliados](programas.md).
 
 **Lo logrado con lo recibido (octubre y noviembre de 2026)**
 
-- Una operación comercial que trabaja con 45 agentes y 112 rutinas (corte del 30 de noviembre de 2026), encendida todo el día en la región de AWS en México.
+- Una operación comercial que trabaja con 48 agentes y 133 rutinas (corte del 3 de diciembre de 2026), encendida todo el día en la región de AWS en México.
 - Una IA de admisiones propia, entrenada sobre NVIDIA Nemotron con conversaciones anónimas, y un examen a ciegas que dice a qué sistema confiarle una escuela. Resultados y advertencias: [el caso con AWS y NVIDIA](https://github.com/victorgalloo/superleads-ai-aws-nvidia/blob/main/README.es.md).
 - Todo documentado en público, en español y en inglés, con cifras fechadas y con lo que falló.
 
