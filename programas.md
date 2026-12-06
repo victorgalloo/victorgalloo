@@ -2,7 +2,7 @@
 
 [Read in English](en/programs.md) · [Volver al perfil](README.md)
 
-SuperLeads ha crecido 100% con recursos propios. Los programas de abajo pagan una parte del cómputo y abren puertas. Aquí está qué se recibió, qué se hizo con eso y qué sigue. Corte del 3 de diciembre de 2026.
+SuperLeads ha crecido 100% con recursos propios. Los programas de abajo pagan una parte del cómputo y abren puertas. Aquí está qué se recibió, qué se hizo con eso y qué sigue. Corte del 6 de diciembre de 2026.
 
 ## Dónde estamos
 
@@ -20,6 +20,7 @@ SuperLeads ha crecido 100% con recursos propios. Los programas de abajo pagan un
 | AWS Community Builders | En lista de espera | 20 de noviembre de 2026 |
 | OpenAI OpenWorks Partner | Nominación enviada; en espera de respuesta | 24 de noviembre de 2026 |
 | Programa de embajadores de Cursor | En espera de respuesta | 29 de noviembre de 2026 |
+| Grok for Startups (xAI) | En espera de respuesta | 5 de diciembre de 2026 |
 
 ## Qué se hizo con lo recibido
 
