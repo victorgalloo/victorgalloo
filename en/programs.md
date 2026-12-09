@@ -2,7 +2,7 @@
 
 [Leer en español](../programas.md) · [Back to the profile](../README.en.md)
 
-SuperLeads has grown 100% bootstrapped. The programs below pay for part of the compute and open doors. This page says what was received, what was done with it and what comes next. As of December 6, 2026.
+SuperLeads has grown 100% bootstrapped. The programs below pay for part of the compute and open doors. This page says what was received, what was done with it and what comes next. As of December 9, 2026.
 
 ## Where we stand
 
@@ -66,7 +66,7 @@ The full plan and what is being requested: [Roadmap and credits ask](https://git
 ## What we give back
 
 - **Public documentation,** in Spanish and English, with dated figures and with the attempts that failed.
-- **Open-source contributions.** 11 open pull requests as of December 3, 2026: 5 to [Hermes Agent](https://github.com/NousResearch/hermes-agent), 4 to [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples), 1 to [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) and 1 to [Agent Squad](https://github.com/2FastLabs/agent-squad).
+- **Open-source contributions.** 11 pull requests as of December 9, 2026. On December 7 the maintainers merged 2 into their projects: one into [Strands Agents SDK](https://github.com/strands-agents/harness-sdk/pull/6468) and one into [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples/pull/2451). 9 are still open: 5 to [Hermes Agent](https://github.com/NousResearch/hermes-agent), 3 to [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples) and 1 to [Agent Squad](https://github.com/2FastLabs/agent-squad).
 - **A case in Spanish and in Mexico.** Constanza runs in the AWS Mexico region, and the problem we work on belongs to schools in Latin America.
 - **What we learn, in writing.** Articles on admissions at [victorgallo.com](https://victorgallo.com).
 

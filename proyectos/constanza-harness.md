@@ -61,19 +61,19 @@ A mí sólo me llega lo que de verdad necesita una persona: un acceso, dinero, a
 
 ## En números
 
-Corte del 6 de diciembre de 2026, del tablero interno de métricas.
+Corte del 9 de diciembre de 2026, del tablero interno de métricas.
 
 | Qué | Cifra |
 |---|---|
 | Agentes con un área a su cargo | 47 |
-| Rutinas activas (las de mi equipo) | 126 |
-| Veces que trabajaron del 3 al 5 de diciembre | 398 |
-| Rutinas con una falla en su última vuelta | 0 (4 en el corte del 3 de diciembre) |
+| Rutinas activas (las de mi equipo) | 109 |
+| Veces que trabajaron del 6 al 8 de diciembre | 436 |
+| Rutinas con una falla en su última vuelta | 1 (ninguna en el corte del 6 de diciembre) |
 | Tiempo en contestarme (mediana) | 2.2 minutos (del 3 al 5 de diciembre; 1 de 1 mensajes contestados) |
 
 ## Cómo está armado
 
-Un servidor encendido todo el día en la región de AWS en México, con Claude en Amazon Bedrock como modelo; desde noviembre de 2026 varias rutinas usan Gemini en Vertex AI, con créditos de Google. Constanza corre sobre [Hermes Agent](https://github.com/NousResearch/hermes-agent), un proyecto abierto al que también aporto mejoras. La página vive detrás del inicio de sesión de SuperLeads.
+Un servidor encendido todo el día en la región de AWS en México, con Claude en Amazon Bedrock como modelo; desde noviembre de 2026 varias rutinas usan Gemini en Vertex AI, con créditos de Google, y desde el 7 de diciembre los agentes y las rutinas trabajan primero con Kiro, de AWS. Constanza corre sobre [Hermes Agent](https://github.com/NousResearch/hermes-agent), un proyecto abierto al que también aporto mejoras. La página vive detrás del inicio de sesión de SuperLeads.
 
 La dirección de SuperLeads tiene su propio equipo de agentes en la misma página.
 

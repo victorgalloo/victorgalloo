@@ -61,19 +61,19 @@ Only what truly needs a person reaches me: an access, money, something legal or 
 
 ## In numbers
 
-As of December 6, 2026, from the internal metrics board.
+As of December 9, 2026, from the internal metrics board.
 
 | What | Figure |
 |---|---|
 | Agents, each owning one area | 47 |
-| Active routines (my team only) | 126 |
-| Times they worked from December 3 to 5 | 398 |
-| Routines that failed on their last run | 0 (4 at the December 3 cut) |
+| Active routines (my team only) | 109 |
+| Times they worked from December 6 to 8 | 436 |
+| Routines that failed on their last run | 1 (none at the December 6 cut) |
 | Time to answer me (median) | 2.2 minutes (December 3 to 5; 1 of 1 messages answered) |
 
 ## How it is built
 
-A server running all day in the AWS Mexico region, with Claude on Amazon Bedrock as the model; since November 2026 several routines use Gemini on Vertex AI, with Google credits. Constanza runs on [Hermes Agent](https://github.com/NousResearch/hermes-agent), an open-source project I also contribute to. The page sits behind SuperLeads' sign-in.
+A server running all day in the AWS Mexico region, with Claude on Amazon Bedrock as the model; since November 2026 several routines use Gemini on Vertex AI, with Google credits, and since December 7 the agents and routines run on Kiro, from AWS, first. Constanza runs on [Hermes Agent](https://github.com/NousResearch/hermes-agent), an open-source project I also contribute to. The page sits behind SuperLeads' sign-in.
 
 SuperLeads' management has its own team of agents on the same page.
 
