@@ -2,7 +2,7 @@
 
 [Read in English](en/programs.md) · [Volver al perfil](README.md)
 
-SuperLeads ha crecido 100% con recursos propios. Los programas de abajo pagan una parte del cómputo y abren puertas. Aquí está qué se recibió, qué se hizo con eso y qué sigue. Corte del 9 de diciembre de 2026.
+SuperLeads ha crecido 100% con recursos propios. Los programas de abajo pagan una parte del cómputo y abren puertas. Aquí está qué se recibió, qué se hizo con eso y qué sigue. Corte del 12 de diciembre de 2026.
 
 ## Dónde estamos
 
@@ -10,7 +10,7 @@ SuperLeads ha crecido 100% con recursos propios. Los programas de abajo pagan un
 |---|---|---|
 | AWS Activate | Aceptado: US$10,000 en créditos otorgados | Octubre de 2026 |
 | AWS (créditos de Kiro) | Activado: US$12,000 en créditos otorgados | Noviembre de 2026 |
-| AWS (créditos de migración) | Otorgados: US$20,000 en créditos, vigentes hasta octubre de 2027 | Noviembre de 2026 |
+| AWS (créditos de migración) | Otorgados: US$20,000 en créditos, vigentes hasta octubre de 2027; segundo tramo: US$60,000 en créditos otorgados, vigentes hasta noviembre de 2027 | Noviembre de 2026; segundo tramo, 11 de diciembre de 2026 |
 | Google for Startups Cloud Program | Aceptado: US$2,000 en créditos otorgados | Octubre de 2026 |
 | PostHog for Startups | Aceptado: US$50,000 en créditos otorgados | Noviembre de 2026 |
 | NVIDIA Inception | Miembro | Octubre de 2026 |
@@ -66,7 +66,7 @@ El plan completo y lo que se solicita: [Plan y solicitud de créditos](https://g
 ## Lo que devolvemos
 
 - **Documentación pública,** en español y en inglés, con cifras fechadas y con los intentos que fallaron.
-- **Aportes a código abierto.** 11 propuestas de mejora al 9 de diciembre de 2026. El 7 de diciembre los responsables integraron 2 a sus proyectos: una en [Strands Agents SDK](https://github.com/strands-agents/harness-sdk/pull/6468) y otra en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples/pull/2451). Siguen abiertas 9: 5 en [Hermes Agent](https://github.com/NousResearch/hermes-agent), 3 en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples) y 1 en [Agent Squad](https://github.com/2FastLabs/agent-squad).
+- **Aportes a código abierto.** 11 propuestas de mejora al 12 de diciembre de 2026. El 7 de diciembre los responsables integraron 2 a sus proyectos: una en [Strands Agents SDK](https://github.com/strands-agents/harness-sdk/pull/6468) y otra en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples/pull/2451). Siguen abiertas 9: 5 en [Hermes Agent](https://github.com/NousResearch/hermes-agent), 3 en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples) y 1 en [Agent Squad](https://github.com/2FastLabs/agent-squad).
 - **Un caso en español y en México.** Constanza corre en la región de AWS en México, y el problema que atacamos es de escuelas de Latinoamérica.
 - **Lo aprendido, por escrito.** Artículos sobre admisiones en [victorgallo.com](https://victorgallo.com).
 
