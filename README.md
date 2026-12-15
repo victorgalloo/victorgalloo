@@ -20,18 +20,18 @@ El código de SuperLeads es de la casa y vive en repositorios privados. Aquí es
 
 ## De un vistazo
 
-Corte del 12 de diciembre de 2026. Estas cifras salen de mi tablero interno de métricas y un agente las pone al día cada 3 días.
+Corte del 15 de diciembre de 2026. Estas cifras salen de mi tablero interno de métricas y un agente las pone al día cada 3 días.
 
 | Qué | Cifra | Qué cuenta |
 |---|---|---|
-| Agentes de IA con un área a su cargo | 48 | Uno por red social, SEO, métricas, clientes, eventos y más |
-| Rutinas activas | 113 | Las de mi equipo: tareas con horario, procedimiento escrito y resultado esperado. El servidor completo, con las del resto de SuperLeads y las internas, corre más |
-| Veces que trabajaron en 3 días | 356 | Del 9 al 11 de diciembre; no cuenta las que corren cada pocos minutos |
-| Pedidos míos registrados | 779 (609 cerrados; 56% de los 45 nuevos del periodo, resueltos) | Todo lo que pido queda anotado hasta que se cierra |
-| Tiempo en contestarme | 2.2 minutos (mediana) | Del 3 al 5 de diciembre, 1 de 1 mensajes en la página contestados; del 6 al 11 no hubo mensajes en la página |
-| Trabajo acumulado | Unos 1,290 cambios guardados en 540 sesiones | Del 11 de agosto al 15 de noviembre de 2026; del 9 al 11 de diciembre se sumaron 121 cambios en 87 sesiones |
+| Agentes de IA con un área a su cargo | 46 | Uno por red social, SEO, métricas, clientes, eventos y más |
+| Rutinas activas | 116 | Las de mi equipo: tareas con horario, procedimiento escrito y resultado esperado. El servidor completo, con las del resto de SuperLeads y las internas, corre más |
+| Veces que trabajaron en 3 días | 380 | Del 12 al 14 de diciembre; no cuenta las que corren cada pocos minutos |
+| Pedidos míos registrados | 788 (639 cerrados; 62% de los 29 nuevos del periodo, resueltos) | Todo lo que pido queda anotado hasta que se cierra |
+| Tiempo en contestarme | 2.2 minutos (mediana) | Del 3 al 5 de diciembre, 1 de 1 mensajes en la página contestados; del 6 al 14 no hubo mensajes en la página |
+| Trabajo acumulado | Unos 1,290 cambios guardados en 540 sesiones | Del 11 de agosto al 15 de noviembre de 2026; del 12 al 14 de diciembre se sumaron 104 cambios en 49 sesiones |
 
-Lo que no salió bien también se cuenta: en este corte, ninguna de las 113 rutinas falló en su última vuelta (1 en el corte del 9 de diciembre, ninguna en el del 6, 4 en el del 3, 1 en el del 30 de noviembre y 4 en el del 27). Las rutinas bajaron de 126 a 109 entre el 6 y el 9 de diciembre porque se pusieron en pausa las que no hacían falta a diario, para cuidar el cómputo (al 12 de diciembre son 113); y desde el 7 de diciembre los agentes y las rutinas trabajan primero con Kiro, de AWS. Entre el 26 y el 27 de noviembre varias rutinas pasaron a Gemini en Vertex AI para trabajar siempre dentro de créditos; los tropiezos de ese cambio se corrigieron en los días siguientes.
+Lo que no salió bien también se cuenta: en este corte, 2 de las 116 rutinas fallaron en su última vuelta (ninguna en el corte del 12 de diciembre, 1 en el del 9, ninguna en el del 6, 4 en el del 3, 1 en el del 30 de noviembre y 4 en el del 27). Las rutinas bajaron de 126 a 109 entre el 6 y el 9 de diciembre porque se pusieron en pausa las que no hacían falta a diario, para cuidar el cómputo (al 15 de diciembre son 116); y desde el 7 de diciembre los agentes y las rutinas trabajan primero con Kiro, de AWS. Entre el 26 y el 27 de noviembre varias rutinas pasaron a Gemini en Vertex AI para trabajar siempre dentro de créditos; los tropiezos de ese cambio se corrigieron en los días siguientes.
 
 ## Lo que construyo
 
@@ -138,7 +138,7 @@ flowchart TB
 | Programa de embajadores de Cursor | En espera de respuesta desde el 29 de noviembre de 2026 | — |
 | Grok for Startups (xAI) | En espera de respuesta desde el 5 de diciembre de 2026 | — |
 
-También aporto a proyectos de código abierto de agentes de IA: 11 propuestas de mejora al 12 de diciembre de 2026. El 7 de diciembre los responsables integraron 2 a sus proyectos: una en [Strands Agents SDK](https://github.com/strands-agents/harness-sdk/pull/6468) y otra en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples/pull/2451). Siguen abiertas 9: 5 en [Hermes Agent](https://github.com/NousResearch/hermes-agent) (sobre el que corre Constanza), 3 en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples) y 1 en [Agent Squad](https://github.com/2FastLabs/agent-squad).
+También aporto a proyectos de código abierto de agentes de IA: 11 propuestas de mejora al 15 de diciembre de 2026. El 7 de diciembre los responsables integraron 2 a sus proyectos: una en [Strands Agents SDK](https://github.com/strands-agents/harness-sdk/pull/6468) y otra en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples/pull/2451). Siguen abiertas 9: 5 en [Hermes Agent](https://github.com/NousResearch/hermes-agent) (sobre el que corre Constanza), 3 en [Amazon Bedrock AgentCore Samples](https://github.com/awslabs/agentcore-samples) y 1 en [Agent Squad](https://github.com/2FastLabs/agent-squad).
 
 Detalle, con lo logrado y lo que sigue: [Programas y aliados](programas.md).
 
@@ -146,7 +146,7 @@ Detalle, con lo logrado y lo que sigue: [Programas y aliados](programas.md).
 
 **Lo logrado con lo recibido (octubre y noviembre de 2026)**
 
-- Una operación comercial que trabaja con 48 agentes y 113 rutinas (corte del 12 de diciembre de 2026), encendida todo el día en la región de AWS en México.
+- Una operación comercial que trabaja con 46 agentes y 116 rutinas (corte del 15 de diciembre de 2026), encendida todo el día en la región de AWS en México.
 - Una IA de admisiones propia, entrenada sobre NVIDIA Nemotron con conversaciones anónimas, y un examen a ciegas que dice a qué sistema confiarle una escuela. Resultados y advertencias: [el caso con AWS y NVIDIA](https://github.com/victorgalloo/superleads-ai-aws-nvidia/blob/main/README.es.md).
 - Todo documentado en público, en español y en inglés, con cifras fechadas y con lo que falló.
 
