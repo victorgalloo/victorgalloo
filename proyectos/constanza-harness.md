@@ -61,14 +61,14 @@ A mí sólo me llega lo que de verdad necesita una persona: un acceso, dinero, a
 
 ## En números
 
-Corte del 15 de diciembre de 2026, del tablero interno de métricas.
+Corte del 18 de diciembre de 2026, del tablero interno de métricas.
 
 | Qué | Cifra |
 |---|---|
 | Agentes con un área a su cargo | 46 |
 | Rutinas activas (las de mi equipo) | 116 |
-| Veces que trabajaron del 12 al 14 de diciembre | 380 |
-| Rutinas con una falla en su última vuelta | 2 (ninguna en el corte del 12 de diciembre) |
+| Veces que trabajaron del 15 al 17 de diciembre | 394 |
+| Rutinas con una falla en su última vuelta | Ninguna (2 en el corte del 15 de diciembre) |
 | Tiempo en contestarme (mediana) | 2.2 minutos (del 3 al 5 de diciembre; 1 de 1 mensajes contestados) |
 
 ## Cómo está armado
